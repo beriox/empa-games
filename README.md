@@ -59,6 +59,29 @@ Plain feedback, given and received well, is how the game — and people — adju
 
 ![Feedback](assets/feedback.jpg)
 
+## Simulation rule: rotate the point of view
+
+To induce empathy, you do not play only one role.
+You play every role, in turns: the newcomer, the last arrived,
+the one already in the group, the mediator, the one carrying the small fire,
+the one who has to let go.
+
+Playing only the newcomer would be exhausting, maybe impossible.
+Playing that point of view at times is different: you feel it,
+then you see it from the other side.
+
+Score rule: the more livability you spread, the more points you gain.
+Stabilize a barycenter, expand a shared context, let livability
+keep spreading after you leave the scene: points.
+
+Premise: it is better to do this live, in real life.
+A high score in the game does not mean much by itself.
+A single act can already be worth a huge amount, maybe it is just one
+but enormous, or enormous acts have already been done outside the game.
+
+After all, it is a game. These are not points for Paradise on Earth.
+Though, well, they could be.
+
 ## Roots in the 1900s
 
 This is not a new theory. The 1900s already said much of this,
