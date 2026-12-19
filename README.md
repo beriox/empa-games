@@ -1,0 +1,82 @@
+# Empa-Games
+### An empathy gamification project
+
+**Work in progress: design notes for a small branching game about finding more ways to understand each other. Not a finished theory, not a lesson. Just mechanics I'm testing.**
+
+A small branching game where you meet people, notice what matters to them,
+and choose how to respond. No moral score. You unlock more possibilities:
+new places, new people, new ways to explain yourself.
+
+## Core mechanics
+
+When someone is carrying a small fire — a need, a worry, a desire to be understood —
+you have three moves:
+
+- **Soothe**: calm the moment, without solving everything
+- **Let go**: step back, protect your own balance
+- **Translate**: find a shared context where you can really explain each other
+
+None of them is always right. Timing and context matter.
+What you don't translate may come back as an echo. What you translate
+can open a common ground you didn't know existed.
+
+![Final model](assets/final-model.png)
+
+## How it evolves
+
+![Evolution](assets/evolution.png)
+
+## When translation is mediated
+
+Sometimes you can't translate directly. A third person, a shared passion,
+a place, a game itself can mediate.
+
+![Mediated translation](assets/mediated.png)
+
+## Repression vs. letting go
+
+Letting go is a choice. Repressing is not, and the fire finds another way out.
+
+![Repression](assets/repression.png)
+
+## Forms of the fire
+
+The fire is not only pain. It can be energy, curiosity, the desire to share
+something beautiful and be understood.
+
+![Forms](assets/forms.png)
+
+## Feedback, plainly
+
+Plain feedback, given and received well, is how the game — and people — adjust.
+
+![Feedback](assets/feedback.png)
+
+## Roots in the 1900s
+
+This is not a new theory. The 1900s already said much of this,
+in shorter and better forms. The soft mission here is different:
+turn those ideas into playable mechanics, so you can train them
+by playing, not by studying.
+
+- **Freud, Jung**: what is repressed returns. In game terms: the echo.
+  What you don't translate doesn't disappear, it comes back in another form.
+- **Carl Rogers**: empathy and unconditional positive regard.
+  In game terms: soothe first, understand before judging.
+- **Watzlawick, Bateson, Palo Alto**: you cannot not communicate,
+  and every message has a content and a relationship level.
+  In game terms: the same words work or fail depending on context.
+- **Eric Berne, Transactional Analysis**: Parent, Adult, Child.
+  In game terms: which part of you is answering, and to which part of them?
+- **Marshall Rosenberg, Nonviolent Communication**: needs behind feelings.
+  In game terms: find the need under the fire, not just the fire.
+- **Vygotsky, maieutics, Socrates before them all**: we learn in dialogue,
+  with someone slightly ahead helping us give birth to what we already know.
+  In game terms: mediated translation, the third element that helps.
+
+None of this is quoted as authority. It's a toolbox.
+The game just asks: what happens if you practice it, scene after scene?
+
+## License
+
+Texts and images: CC BY-SA 4.0. Code, if any: MIT.
