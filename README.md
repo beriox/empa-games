@@ -24,7 +24,7 @@ can open a common ground you didn't know existed.
 
 ## How it evolves
 
-![Evolution](assets/evolution.jog)
+![Evolution](assets/evolution.jpg)
 
 ## When translation is mediated
 
