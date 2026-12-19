@@ -7,6 +7,13 @@ A small branching game where you meet people, notice what matters to them,
 and choose how to respond. No moral score. You unlock more possibilities:
 new places, new people, new ways to explain yourself.
 
+## Mission
+
+The mission is a continuous co-creation, aimed at an unprecedented livability.
+Positive gamification: the more people gain points by spreading
+livability, the better the whole systems works. Work, friends, life
+all stay. Contexts just become more livable, for everyone who uses it, in their own way, in the various worlds.
+
 ## Core mechanics
 
 When someone is carrying a small fire — a need, a worry, a desire to be understood —
